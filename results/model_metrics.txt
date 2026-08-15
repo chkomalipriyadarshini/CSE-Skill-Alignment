@@ -1,0 +1,8 @@
+Model: Random Forest Regressor
+Target: Employability Score
+Records: 3000
+Training Records: 2400
+Testing Records: 600
+MAE: 1.0166
+MSE: 1.9404
+R2 Score: 0.9749
